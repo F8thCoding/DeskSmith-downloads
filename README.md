@@ -1,0 +1,115 @@
+# DeskSmith
+
+AI agents for your email, research, logistics and finance, working on your own Claude subscription. They draft and
+prepare; you decide. Nothing is sent or saved until you say so.
+
+## Download
+
+**[Download DeskSmith for Windows](https://github.com/F8thCoding/DeskSmith-downloads/releases/latest/download/DeskSmith-Setup.exe)**
+(Windows 10 or 11, 64-bit)
+
+You also need:
+
+- **A Claude Pro or Max subscription.** DeskSmith's agents run through Claude Code on your subscription, within its
+  usage limits, so nothing is billed by usage.
+- **Or an Anthropic API key**, if you'd rather pay as you go: in Settings, click **Sign in with an API account**. Every
+  task is then billed to that account at API prices, including the work DeskSmith does by itself, such as reading bills
+  and shipping mail. Set a spending limit in the Anthropic Console. DeskSmith uses an API key only if you choose to.
+  The account needs credit: after you sign in, DeskSmith checks it with one tiny request (well under a tenth of a
+  cent), and tasks wait until Claude answers on it.
+- **Your email**, for the email agent: Mozilla Thunderbird, with the connector DeskSmith gives you, or a Gmail,
+  Outlook.com, Microsoft 365 or other IMAP account that DeskSmith connects to directly.
+
+## Install
+
+1. Run **DeskSmith-Setup.exe**. It installs for you only, without administrator rights.
+2. Windows may say *Windows protected your PC*: the installer isn't signed with a code-signing certificate yet.
+   Click **More info**, then **Run anyway**.
+3. DeskSmith opens. If Claude Code isn't on this computer, click **Install Claude Code**. Then click **Sign in with
+   Claude** and sign in, in your browser, with the account that has your subscription.
+4. Connect your email: Thunderbird the way the dashboard shows you, or Gmail, Outlook or another account in
+   **Settings > Your email**.
+
+Closing the window keeps DeskSmith working in the background: click its icon next to the clock to open it again, or
+right-click the icon to quit. Settings can start it when you sign in to Windows.
+
+## Updates
+
+DeskSmith looks for a new version when it starts and every few hours. When one is ready, a blue bar says so: click
+**Update now**. It downloads, installs and restarts by itself, and your work and settings stay as they are. DeskSmith
+only installs updates signed with its own key.
+
+## Where things are
+
+- The app: `%LOCALAPPDATA%\DeskSmith`
+- Your work, settings, the Thunderbird connector and your email sign-in: `%APPDATA%\DeskSmith`. Uninstalling
+  DeskSmith (Windows Settings > Apps) leaves this folder alone; delete it yourself if you want everything gone.
+
+## Privacy
+
+DeskSmith runs on your computer. It has no account or server of its own, and it sends its developer nothing about you
+or how you use it. What leaves your computer goes to:
+
+- **Anthropic, through Claude Code:** what the agents work on. That's the emails DeskSmith passes them, their
+  attachments, the folders you share with them and what you type. It goes under your own Claude account or API key, and
+  Anthropic's privacy policy and your account's privacy settings decide how it's kept and used. Claude Code may also
+  send Anthropic its own usage and error reports, as it does when you use it yourself.
+- **Websites:** the agents search the web and open pages, such as a supplier's invoice link or a carrier's tracking
+  page. Those sites see your internet address, as when you browse. An agent opens only addresses that came from
+  outside DeskSmith, exactly as written there: in an email, a file, your own words or a search result. It can't make up
+  an address, so it can't slip your information into one.
+- **Google, Microsoft or your mail provider**, if you connect Gmail, Outlook or another account instead of using
+  Thunderbird: DeskSmith connects from your computer straight to them, encrypted, to read your Inbox and Junk folders
+  and send the replies you approve. Nothing passes through anyone else.
+- **GitHub:** DeskSmith asks it whether there's a new version.
+- **The people you write to:** only the replies you approve, sent by Thunderbird or from your email account.
+
+Everything else stays in `%APPDATA%\DeskSmith`: copies of the emails DeskSmith read, the agents' work and your
+settings. It's stored like your other files, so anyone who can sign in to your Windows account can read it. Your
+email password or sign-in is encrypted for your Windows account, so a copy of the file alone is no use to anyone,
+but programs running as you can still read it. **Disconnect** in Settings deletes it.
+
+## Accuracy
+
+The agents are AI, and AI makes mistakes. An agent can misread an email, get a name, amount or date wrong, or say a
+page supports something it doesn't. That's why nothing goes out until you approve it. Read every draft, check amounts
+and due dates against the original, and open the sources a research report cites. A tracking status is only as
+current as the carrier's page. Nothing DeskSmith produces is legal, tax, financial or other professional advice.
+
+## License
+
+© 2026 F8thCoding. All rights reserved.
+
+DeskSmith is proprietary, commercial software, and this is a preview: for now you may install and use it only to
+evaluate it. You may not copy, sell, redistribute, modify or reverse engineer DeskSmith, in whole or in part, without a
+license from F8thCoding, except as the law expressly allows. To show DeskSmith to someone, share the link to this page
+rather than the installer.
+
+DeskSmith is provided as is, without warranty of any kind. To the extent the law allows, its author isn't liable for
+any loss or damage from using it, including from an email sent, a payment made or a decision taken on the agents'
+work.
+
+DeskSmith is an independent app, not made or endorsed by Anthropic. Claude and Claude Code are Anthropic's, and your
+subscription or API account is under Anthropic's terms. DeskSmith includes open-source software, which keeps its own
+license.
+
+## Problems and ideas
+
+Report a problem or suggest an idea on the [Issues page](https://github.com/F8thCoding/DeskSmith-downloads/issues).
+You need a free GitHub account. Please include:
+
+- your DeskSmith version (in Settings, under *About DeskSmith*) and your Windows version
+- what you did, what happened, and what you expected instead
+- the lines from **Activity** around the problem. If DeskSmith stopped or misbehaved, add the end of
+  `%APPDATA%\DeskSmith\desksmith.log`. Read it first: it can name your files and folders.
+
+Issues are public. Don't paste your emails, attachments, names, addresses, account numbers or keys: describe them, or
+replace them with made-up ones.
+
+For a security problem, don't open an issue. Use **Report a vulnerability** on the
+[Security tab](https://github.com/F8thCoding/DeskSmith-downloads/security), so the details stay private until it's
+fixed.
+
+## What's new
+
+See [Releases](https://github.com/F8thCoding/DeskSmith-downloads/releases).
