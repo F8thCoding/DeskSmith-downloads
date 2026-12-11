@@ -51,7 +51,9 @@ DeskSmith runs on your computer. It has no account or server of its own, and it 
 or how you use it. What leaves your computer goes to:
 
 - **Anthropic, through Claude Code:** what the agents work on. That's the emails DeskSmith passes them, their
-  attachments, the folders you share with them and what you type. It goes under your own Claude account or API key, and
+  attachments, the folders you share with them and what you type. When you click **Learn my writing style**, it's
+  also your last 30 sent emails, in your own words only (no quoted emails, no email addresses). And when a reply goes
+  out changed, DeskSmith sends the agent's draft and what you sent, to learn from your edits. It goes under your own Claude account or API key, and
   Anthropic's privacy policy and your account's privacy settings decide how it's kept and used. Claude Code may also
   send Anthropic its own usage and error reports, as it does when you use it yourself.
 - **Websites:** the agents search the web and open pages, such as a supplier's invoice link or a carrier's tracking
@@ -60,7 +62,8 @@ or how you use it. What leaves your computer goes to:
   an address, so it can't slip your information into one.
 - **Google, Microsoft or your mail provider**, if you connect Gmail, Outlook or another account instead of using
   Thunderbird: DeskSmith connects from your computer straight to them, encrypted, to read your Inbox and Junk folders
-  and send the replies you approve. Nothing passes through anyone else.
+  and send the replies you approve. If you turn on drafts in your mailbox, it also puts drafts in your Drafts folder
+  and looks in your sent mail for the replies you send yourself. Nothing passes through anyone else.
 - **GitHub:** DeskSmith asks it whether there's a new version.
 - **The people you write to:** only the replies you approve, sent by Thunderbird or from your email account.
 
