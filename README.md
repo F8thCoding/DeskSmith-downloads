@@ -1,7 +1,14 @@
+<img src="images/icon.png" width="72" height="72" alt="">
+
 # DeskSmith
 
 AI agents for your email, research, logistics and finance, working on your own Claude subscription. They draft and
 prepare; you decide. Nothing is sent or saved until you say so.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/inbox-dark.png">
+  <img src="images/inbox-light.png" alt="DeskSmith's Inbox: a customer asks for a quote, and the reply the agent drafted waits for you to check it and save it to your drafts">
+</picture>
 
 ## Download
 
@@ -79,6 +86,13 @@ The agents are AI, and AI makes mistakes. An agent can misread an email, get a n
 page supports something it doesn't. That's why nothing goes out until you approve it. Read every draft, check amounts
 and due dates against the original, and open the sources a research report cites. A tracking status is only as
 current as the carrier's page. Nothing DeskSmith produces is legal, tax, financial or other professional advice.
+
+Each piece of work shows the email it came from, and anything the agent thinks you should check before relying on it:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/finance-dark.png">
+  <img src="images/finance-light.png" alt="The finance agent's check of a supplier's invoice: the email it came from, and a warning that the bank account isn't the one the supplier used before">
+</picture>
 
 ## License
 
