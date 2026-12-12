@@ -8,10 +8,10 @@
 replies, check your invoices, track your shipments and research for you, on your own Claude subscription. Nothing is
 sent or saved until you say so.
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/inbox-dark.png">
   <img src="images/inbox-light.png" alt="DeskSmith's Inbox: a customer asks for a quote, and the reply the agent drafted waits for you to check it and save it to your drafts">
-</picture>
+</picture></p>
 
 - **Replies ready for your OK.** Every email that needs an answer gets a draft, written from the email, your earlier
   emails with that person and the folders you share. DeskSmith can learn your writing style from your sent mail, and
