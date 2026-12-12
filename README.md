@@ -2,13 +2,31 @@
 
 # DeskSmith
 
-AI agents for your email, research, logistics and finance, working on your own Claude subscription. They draft and
-prepare; you decide. Nothing is sent or saved until you say so.
+[![Latest version](https://img.shields.io/github/v/release/F8thCoding/DeskSmith-downloads?label=latest%20version&color=1d3f8f)](https://github.com/F8thCoding/DeskSmith-downloads/releases/latest)
+
+**Spend your time checking replies, not writing them.** DeskSmith is a Windows app whose AI agents draft your email
+replies, check your invoices, track your shipments and research for you, on your own Claude subscription. Nothing is
+sent or saved until you say so.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/inbox-dark.png">
   <img src="images/inbox-light.png" alt="DeskSmith's Inbox: a customer asks for a quote, and the reply the agent drafted waits for you to check it and save it to your drafts">
 </picture>
+
+- **Replies ready for your OK.** Every email that needs an answer gets a draft, written from the email, your earlier
+  emails with that person and the folders you share. DeskSmith can learn your writing style from your sent mail, and
+  it learns from the changes you make. Newsletters and junk go to Others and Spam, out of your way.
+- **Invoices and bills checked.** The finance agent checks the arithmetic, the VAT and the bank details, keeps track of
+  what's paid and what's overdue, drafts your invoices and follows up what's unpaid. The email agent can pass it the
+  invoices you receive.
+- **Shipments and research.** The logistics agent tracks shipments, compares carriers and prepares shipping paperwork.
+  The research agent searches the web and writes a report that links every source.
+- **Runs on your computer.** DeskSmith has no account or server of its own, and it sends its developer nothing about
+  you or how you use it: see [what goes where](#privacy).
+
+It works with Thunderbird, Gmail, Outlook and Microsoft 365, or another email account.
+
+If DeskSmith saves you time, click ⭐ **Star** at the top of this page: it helps other people find it.
 
 ## Download
 
