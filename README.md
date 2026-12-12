@@ -9,8 +9,8 @@ replies, check your invoices, track your shipments and research for you, on your
 sent or saved until you say so.
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/inbox-dark.png">
-  <img src="images/inbox-light.png" alt="DeskSmith's Inbox: a customer asks for a quote, and the reply the agent drafted waits for you to check it and save it to your drafts">
+  <source media="(prefers-color-scheme: dark)" srcset="images/demo-dark.gif">
+  <img src="images/demo-light.gif" alt="DeskSmith at work: a customer's email asking for a quote comes in, the agent writes a reply, and you read it and save it to your Drafts">
 </picture></p>
 
 - **Replies ready for your OK.** Every email that needs an answer gets a draft, written from the email, your earlier
