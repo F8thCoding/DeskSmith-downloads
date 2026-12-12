@@ -19,7 +19,7 @@ You also need:
 
 - **A Claude Pro or Max subscription.** DeskSmith's agents run through Claude Code on your subscription, within its
   usage limits, so nothing is billed by usage.
-- **Or an Anthropic API key**, if you'd rather pay as you go: in Settings, click **Sign in with an API account**. Every
+- **Or an Anthropic API key**, if you'd rather pay as you go: in **Settings > Claude**, click **Sign in with an API account**. Every
   task is then billed to that account at API prices, including the work DeskSmith does by itself, such as reading bills
   and shipping mail. Set a spending limit in the Anthropic Console. DeskSmith uses an API key only if you choose to.
   The account needs credit: after you sign in, DeskSmith checks it with one tiny request (well under a tenth of a
@@ -35,7 +35,7 @@ You also need:
 3. DeskSmith opens. If Claude Code isn't on this computer, click **Install Claude Code**. Then click **Sign in with
    Claude** and sign in, in your browser, with the account that has your subscription.
 4. Connect your email: Thunderbird the way the dashboard shows you, or Gmail, Outlook or another account in
-   **Settings > Your email**.
+   **Settings > Email**.
 
 Closing the window keeps DeskSmith working in the background: click its icon next to the clock to open it again, or
 right-click the icon to quit. Settings can start it when you sign in to Windows.
@@ -78,7 +78,7 @@ or how you use it. What leaves your computer goes to:
 Everything else stays in `%APPDATA%\DeskSmith`: copies of the emails DeskSmith read, the agents' work and your
 settings. It's stored like your other files, so anyone who can sign in to your Windows account can read it. Your
 email password or sign-in is encrypted for your Windows account, so a copy of the file alone is no use to anyone,
-but programs running as you can still read it. **Disconnect** in Settings deletes it.
+but programs running as you can still read it. **Disconnect** in **Settings > Email** deletes it.
 
 ## Accuracy
 
@@ -116,7 +116,7 @@ license.
 Report a problem or suggest an idea on the [Issues page](https://github.com/F8thCoding/DeskSmith-downloads/issues).
 You need a free GitHub account. Please include:
 
-- your DeskSmith version (in Settings, under *About DeskSmith*) and your Windows version
+- your DeskSmith version (in **Settings > DeskSmith**) and your Windows version
 - what you did, what happened, and what you expected instead
 - the lines from **Activity** around the problem. If DeskSmith stopped or misbehaved, add the end of
   `%APPDATA%\DeskSmith\desksmith.log`. Read it first: it can name your files and folders.
