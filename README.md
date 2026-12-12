@@ -62,8 +62,9 @@ or how you use it. What leaves your computer goes to:
   an address, so it can't slip your information into one.
 - **Google, Microsoft or your mail provider**, if you connect Gmail, Outlook or another account instead of using
   Thunderbird: DeskSmith connects from your computer straight to them, encrypted, to read your Inbox and Junk folders
-  and send the replies you approve. If you turn on drafts in your mailbox, it also puts drafts in your Drafts folder
-  and looks in your sent mail for the replies you send yourself. Nothing passes through anyone else.
+  and send the replies you approve. It also looks in your sent mail for the replies you send yourself (which email
+  each one answers, and who it went to), so it drafts no reply to an email you've already answered. If you turn on
+  drafts in your mailbox, it also puts drafts in your Drafts folder. Nothing passes through anyone else.
 - **GitHub:** DeskSmith asks it whether there's a new version.
 - **The people you write to:** only the replies you approve, sent by Thunderbird or from your email account.
 
