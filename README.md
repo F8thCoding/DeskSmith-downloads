@@ -16,6 +16,12 @@ sent or saved until you say so.
 - **Replies ready for your OK.** Every email that needs an answer gets a draft, written from the email, your earlier
   emails with that person and the folders you share. DeskSmith can learn your writing style from your sent mail, and
   it learns from the changes you make. Newsletters and junk go to Others and Spam, out of your way.
+- **Promises kept, quotes followed.** Dates promised in your emails, yours and theirs, are listed in one place:
+  DeskSmith reminds you the day before yours are due and drafts a friendly follow-up when theirs pass. A yes to your
+  quote gets its invoice drafted from the quoted prices, and the job is followed until it's paid and delivered.
+- **Checked before it goes out.** A weekday that doesn't match its date, a price unlike your earlier quote, a delivery
+  promised before the goods arrive: the draft says so before you send it. Email in a language you don't read gets
+  its reply in that language, with yours beside it, sentence by sentence.
 - **Invoices and bills checked.** The finance agent checks the arithmetic, the VAT and the bank details, keeps track of
   what's paid and what's overdue, drafts your invoices and follows up what's unpaid. The email agent can pass it the
   invoices you receive.
