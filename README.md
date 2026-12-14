@@ -27,8 +27,9 @@ sent or saved until you say so.
   invoices you receive.
 - **Shipments and research.** The logistics agent tracks shipments, compares carriers and prepares shipping paperwork.
   The research agent searches the web and writes a report that links every source.
-- **Runs on your computer.** DeskSmith has no account or server of its own, and it sends its developer nothing about
-  you or how you use it: see [what goes where](#privacy).
+- **Runs on your computer.** DeskSmith has no server of its own, and it sends its developer nothing about how you use
+  it. Its license check tells Polar, which sells it, your license key and nothing else about you: see
+  [what goes where](#privacy).
 
 It works with Thunderbird, Gmail, Outlook and Microsoft 365, or another email account.
 
@@ -50,6 +51,29 @@ You also need:
   cent), and tasks wait until Claude answers on it.
 - **Your email**, for the email agent: Mozilla Thunderbird, with the connector DeskSmith gives you, or a Gmail,
   Outlook.com, Microsoft 365 or other IMAP account that DeskSmith connects to directly.
+
+## Free for 30 days, then a license
+
+DeskSmith is free for 30 days from the day you first open it, with every agent and every feature, and without a card
+or an account. After that the agents need a license, a monthly subscription: the price is shown at checkout. Until you
+add one, new email and your requests wait in the queue, DeskSmith's own daily work (payment reminders, the morning
+shipment check) pauses, and everything DeskSmith already did stays where it is. The dashboard counts down the last week
+of the trial.
+
+- **Buying.** Click **Buy DeskSmith** in the app (in **Settings > DeskSmith**, and in the bar at the top in the trial's
+  last week), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
+  which sells DeskSmith as its merchant of record, takes the payment, adds the VAT or sales tax that applies where you
+  live and keeps your invoices. Your card details go to Polar, never to DeskSmith.
+- **Your license key** is on the page Polar shows when you've paid, and in Polar's
+  [customer portal](https://polar.sh/desksmith/portal) (**Find your license key** in **Settings > DeskSmith** opens
+  it): sign in there with the email you bought with, and Polar emails you a code. Then paste the key in
+  **Settings > DeskSmith** and click **Activate**.
+- **Two computers.** A license works on two computers at a time. To move it, click **Deactivate on this computer** in
+  **Settings > DeskSmith** on the old one first, or remove the old computer in the customer portal.
+- **Cancelling.** Cancel in the customer portal (**Manage your license** in **Settings > DeskSmith** opens it): DeskSmith
+  keeps working until the end of the period you paid for, and you can undo the cancellation until then.
+- **When Polar can't be reached.** DeskSmith checks your license with Polar once a day. If it can't reach Polar, your
+  license keeps working for 7 days; then the agents wait until DeskSmith can check it again.
 
 ## Install
 
@@ -75,11 +99,14 @@ only installs updates signed with its own key.
 - The app: `%LOCALAPPDATA%\DeskSmith`
 - Your work, settings, the Thunderbird connector and your email sign-in: `%APPDATA%\DeskSmith`. Uninstalling
   DeskSmith (Windows Settings > Apps) leaves this folder alone; delete it yourself if you want everything gone.
+- The day your free trial started is kept in that folder and in two places outside it: the Windows registry, and a
+  file shared by every Windows account on this computer. So installing DeskSmith again, or using it from another
+  account, doesn't start a new trial. Nothing else is kept there.
 
 ## Privacy
 
-DeskSmith runs on your computer. It has no account or server of its own, and it sends its developer nothing about you
-or how you use it. What leaves your computer goes to:
+DeskSmith runs on your computer. It has no server of its own, and it sends its developer nothing about how you use
+it. What leaves your computer goes to:
 
 - **Anthropic, through Claude Code:** what the agents work on. That's the emails DeskSmith passes them, their
   attachments, the folders you share with them and what you type. When you click **Learn my writing style**, it's
@@ -96,13 +123,23 @@ or how you use it. What leaves your computer goes to:
   and send the replies you approve. It also looks in your sent mail for the replies you send yourself (which email
   each one answers, and who it went to), so it drafts no reply to an email you've already answered. If you turn on
   drafts in your mailbox, it also puts drafts in your Drafts folder. Nothing passes through anyone else.
+- **Polar, which sells DeskSmith:** when you activate a license, and once a day after that, DeskSmith sends Polar your
+  license key, a number that stands for this computer (made from Windows' own ID for it, which can't be worked out
+  from the number) and a name for the activation, such as *Windows computer, activated 2027-01-14*, so you can tell
+  your computers apart in the customer portal. Polar answers whether the license holds, with the email it was bought
+  with, which **Settings > DeskSmith** shows. You pay on Polar's page in your browser, so DeskSmith never sees your
+  card. Polar's [privacy policy](https://polar.sh/legal/privacy) covers what it keeps.
+- **Anthropic or Polar, for the date:** about once an hour DeskSmith asks `api.anthropic.com` for the time (or
+  `api.polar.sh`, when Anthropic doesn't answer), so turning the computer's clock back can't stretch the free trial.
+  The request carries nothing about you; like any website, they see your internet address.
 - **GitHub:** DeskSmith asks it whether there's a new version.
 - **The people you write to:** only the replies you approve, sent by Thunderbird or from your email account.
 
 Everything else stays in `%APPDATA%\DeskSmith`: copies of the emails DeskSmith read, the agents' work and your
 settings. It's stored like your other files, so anyone who can sign in to your Windows account can read it. Your
 email password or sign-in is encrypted for your Windows account, so a copy of the file alone is no use to anyone,
-but programs running as you can still read it. **Disconnect** in **Settings > Email** deletes it.
+but programs running as you can still read it. **Disconnect** in **Settings > Email** deletes it. Your license key is
+encrypted the same way.
 
 ## Accuracy
 
@@ -122,14 +159,17 @@ Each piece of work shows the email it came from, and anything the agent thinks y
 
 © 2026 F8thCoding. All rights reserved.
 
-DeskSmith is proprietary, commercial software, and this is a preview: for now you may install and use it only to
-evaluate it. You may not copy, sell, redistribute, modify or reverse engineer DeskSmith, in whole or in part, without a
-license from F8thCoding, except as the law expressly allows. To show DeskSmith to someone, share the link to this page
-rather than the installer.
+DeskSmith is commercial software. You may install it and use it free for 30 days. After that, using its agents takes
+a license, sold by Polar as DeskSmith's merchant of record under its [buyer terms](https://polar.sh/legal/checkout-buyer-terms).
+A license may be active on two computers at a time, for as long as its subscription runs.
+
+You may not copy, sell, rent, lend or redistribute DeskSmith or a license key, modify or reverse engineer DeskSmith, or
+get around its license check or free trial, in whole or in part, except as the law expressly allows. To show DeskSmith
+to someone, share the link to this page rather than the installer.
 
 DeskSmith is provided as is, without warranty of any kind. To the extent the law allows, its author isn't liable for
 any loss or damage from using it, including from an email sent, a payment made or a decision taken on the agents'
-work.
+work. Nothing here limits the rights you have as a consumer where you live.
 
 DeskSmith is an independent app, not made or endorsed by Anthropic. Claude and Claude Code are Anthropic's, and your
 subscription or API account is under Anthropic's terms. DeskSmith includes open-source software, which keeps its own
