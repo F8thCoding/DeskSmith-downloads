@@ -57,11 +57,12 @@ You also need:
 DeskSmith is free for 30 days from the day you first open it, with every agent and every feature, and without a card
 or an account. After that the agents need a license, a monthly subscription: the price is shown at checkout. Until you
 add one, new email and your requests wait in the queue, DeskSmith's own daily work (payment reminders, the morning
-shipment check) pauses, and everything DeskSmith already did stays where it is. The dashboard counts down the last week
-of the trial.
+shipment check) pauses, and everything DeskSmith already did stays where it is. Each time DeskSmith starts without a
+license, a window says how many days of the trial are left, or that it has ended, and the bar at the top counts down
+the trial's last week.
 
-- **Buying.** Click **Buy DeskSmith** in the app (in **Settings > DeskSmith**, and in the bar at the top in the trial's
-  last week), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
+- **Buying.** Click **Buy DeskSmith** in the app (in that window, in **Settings > DeskSmith**, and in the bar at the
+  top in the trial's last week), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
   which sells DeskSmith as its merchant of record, takes the payment, adds the VAT or sales tax that applies where you
   live and keeps your invoices. Your card details go to Polar, never to DeskSmith.
 - **Your license key** is on the page Polar shows when you've paid, and in Polar's
