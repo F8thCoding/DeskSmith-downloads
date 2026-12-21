@@ -4,34 +4,50 @@
 
 [![Latest version](https://img.shields.io/github/v/release/F8thCoding/DeskSmith-downloads?label=latest%20version&color=1d3f8f)](https://github.com/F8thCoding/DeskSmith-downloads/releases/latest)
 
-**Spend your time checking replies, not writing them.** DeskSmith is a Windows app whose AI agents draft your email
-replies, check your invoices, track your shipments and research for you, on your own Claude subscription. Nothing is
+**Your business email, answered before you open it.**
+
+For people who run a small business and answer their own email: customers asking for quotes, suppliers sending
+invoices, shipments to follow, promises to keep. DeskSmith is a Windows app whose AI agents draft your replies, check
+your invoices and follow your shipments, on your own Claude subscription. You read the work and click send: nothing is
 sent or saved until you say so.
+
+**Free for 30 days, with every feature and no card. Then €7.99 a month**, plus your Claude Pro or Max subscription.
+
+**[Download DeskSmith for Windows](https://github.com/F8thCoding/DeskSmith-downloads/releases/latest/download/DeskSmith-Setup.exe)**
+· Windows 10 or 11 · works with Gmail, Outlook, Microsoft 365, Thunderbird or another email account
 
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/demo-dark.gif">
   <img src="images/demo-light.gif" alt="DeskSmith at work: a customer's email asking for a quote comes in, the agent writes a reply, and you read it and save it to your Drafts">
 </picture></p>
 
-- **Replies ready for your OK.** Every email that needs an answer gets a draft, written from the email, your earlier
-  emails with that person and the folders you share. DeskSmith can learn your writing style from your sent mail, and
-  it learns from the changes you make. Newsletters and junk go to Others and Spam, out of your way.
-- **Promises kept, quotes followed.** Dates promised in your emails, yours and theirs, are listed in one place:
-  DeskSmith reminds you the day before yours are due and drafts a friendly follow-up when theirs pass. A yes to your
-  quote gets its invoice drafted from the quoted prices, and the job is followed until it's paid and delivered.
-- **Checked before it goes out.** A weekday that doesn't match its date, a price unlike your earlier quote, a delivery
-  promised before the goods arrive: the draft says so before you send it. Email in a language you don't read gets
-  its reply in that language, with yours beside it, sentence by sentence.
-- **Invoices and bills checked.** The finance agent checks the arithmetic, the VAT and the bank details, keeps track of
-  what's paid and what's overdue, drafts your invoices and follows up what's unpaid. The email agent can pass it the
-  invoices you receive.
-- **Shipments and research.** The logistics agent tracks shipments, compares carriers and prepares shipping paperwork.
-  The research agent searches the web and writes a report that links every source.
+### "I spend half my day answering email."
+
+Every email that needs an answer gets a draft, written from the email, your earlier emails with that person and the
+folders you share. DeskSmith can learn your writing style from your sent mail, and it learns from the changes you make.
+Email in a language you don't read gets its reply in that language, with yours beside it, sentence by sentence.
+Newsletters and junk go to Others and Spam, out of your way.
+
+### "I forget what I promised, and I forget to chase payment."
+
+Dates promised in your emails, yours and theirs, are listed in one place: DeskSmith reminds you the day before yours
+are due and drafts a friendly follow-up when theirs pass. A yes to your quote gets its invoice drafted from the quoted
+prices, and the job is followed until it's paid and delivered. The finance agent keeps track of what's paid and what's
+overdue, and follows up what's unpaid.
+
+### "I nearly paid a fake invoice."
+
+The finance agent checks the arithmetic, the VAT and the bank details of the invoices you receive, and warns you when a
+supplier's bank account isn't the one they used before. Your own drafts are checked before they go out too: a weekday
+that doesn't match its date, a price unlike your earlier quote, a delivery promised before the goods arrive.
+
+### And more
+
+- **Shipments.** The logistics agent tracks shipments, compares carriers and prepares shipping paperwork.
+- **Research.** The research agent searches the web and writes a report that links every source.
 - **Runs on your computer.** DeskSmith has no server of its own, and it sends its developer nothing about how you use
   it. Its license check tells Polar, which sells it, your license key and nothing else about you: see
   [what goes where](#privacy).
-
-It works with Thunderbird, Gmail, Outlook and Microsoft 365, or another email account.
 
 If DeskSmith saves you time, click ⭐ **Star** at the top of this page: it helps other people find it.
 
@@ -55,11 +71,11 @@ You also need:
 ## Free for 30 days, then a license
 
 DeskSmith is free for 30 days from the day you first open it, with every agent and every feature, and without a card
-or an account. After that the agents need a license, a monthly subscription: the price is shown at checkout. Until you
-add one, new email and your requests wait in the queue, DeskSmith's own daily work (payment reminders, the morning
-shipment check) pauses, and everything DeskSmith already did stays where it is. Each time DeskSmith starts without a
-license, a window says how many days of the trial are left, or that it has ended, and the bar at the top counts down
-the trial's last week.
+or an account. After that the agents need a license, a monthly subscription of €7.99 (Polar adds the VAT or sales tax
+that applies where you live). Until you add one, new email and your requests wait in the queue, DeskSmith's own daily
+work (payment reminders, the morning shipment check) pauses, and everything DeskSmith already did stays where it is.
+Each time DeskSmith starts without a license, a window says how many days of the trial are left, or that it has ended,
+and the bar at the top counts down the trial's last week.
 
 - **Buying.** Click **Buy DeskSmith** in the app (in that window, in **Settings > DeskSmith**, and in the bar at the
   top in the trial's last week), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
