@@ -109,9 +109,10 @@ right-click the icon to quit. Settings can start it when you sign in to Windows.
 
 ## Updates
 
-DeskSmith looks for a new version when it starts and every few hours. When one is ready, a blue bar says so: click
-**Update now**. It downloads, installs and restarts by itself, and your work and settings stay as they are. DeskSmith
-only installs updates signed with its own key.
+DeskSmith updates itself. It looks for a new version when it starts and every few hours, and installs it once you and
+the agents pause for two minutes. It waits while an agent works, and for up to 3 days while you have text you haven't sent.
+A notification then says what's new. If you'd rather not wait, click **Update now** in the blue bar. Your work and
+settings stay as they are, and DeskSmith only installs updates signed with its own key.
 
 ## Where things are
 
@@ -151,7 +152,7 @@ it. What leaves your computer goes to:
 - **Anthropic or Polar, for the date:** about once an hour DeskSmith asks `api.anthropic.com` for the time (or
   `api.polar.sh`, when Anthropic doesn't answer), so turning the computer's clock back can't stretch the free trial.
   The request carries nothing about you; like any website, they see your internet address.
-- **GitHub:** DeskSmith asks it whether there's a new version.
+- **GitHub:** DeskSmith asks it whether there's a new version, and downloads it from there.
 - **The people you write to:** only the replies you approve, sent by Thunderbird or from your email account.
 
 Everything else stays in `%APPDATA%\DeskSmith`: copies of the emails DeskSmith read, the agents' work and your
