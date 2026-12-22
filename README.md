@@ -76,7 +76,8 @@ Canada and India, tax is added at checkout). Until you add one, new email and yo
 DeskSmith's own daily work (payment reminders, the morning shipment check) pauses, and everything DeskSmith already did
 stays where it is.
 Each time DeskSmith starts without a license, a window says how many days of the trial are left, or that it has ended,
-and the bar at the top counts down the trial's last 3 days. A trial that started before version 1.2.1 keeps its 30 days.
+and the bar at the top counts down the trial's last 3 days. If your trial started before version
+1.2.1, it has up to 7 days left from the day you update.
 
 - **Buying.** Click **Buy DeskSmith** in the app (in that window, in **Settings > DeskSmith**, and in the bar at the
   top in the trial's last 3 days), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
