@@ -11,7 +11,7 @@ invoices, shipments to follow, promises to keep. DeskSmith is a Windows app whos
 your invoices and follow your shipments, on your own Claude subscription. You read the work and click send: nothing is
 sent or saved until you say so.
 
-**Free for 30 days, with every feature and no card. Then €7.99 a month, or €79.90 a year (two months free)**, plus your Claude Pro or Max subscription.
+**Free for 7 days, with every feature and no card. Then €7.99 a month, or €79.90 a year (two months free)**, plus your Claude Pro or Max subscription.
 
 **[Download DeskSmith for Windows](https://github.com/F8thCoding/DeskSmith-downloads/releases/latest/download/DeskSmith-Setup.exe)**
 · Windows 10 or 11 · works with Gmail, Outlook, Microsoft 365, Thunderbird or another email account
@@ -68,18 +68,18 @@ You also need:
 - **Your email**, for the email agent: Mozilla Thunderbird, with the connector DeskSmith gives you, or a Gmail,
   Outlook.com, Microsoft 365 or other IMAP account that DeskSmith connects to directly.
 
-## Free for 30 days, then a license
+## Free for 7 days, then a license
 
-DeskSmith is free for 30 days from the day you first open it, with every agent and every feature, and without a card
+DeskSmith is free for 7 days from the day you first open it, with every agent and every feature, and without a card
 or an account. After that the agents need a license: €7.99 a month, or €79.90 a year (any VAT is included; in the US,
 Canada and India, tax is added at checkout). Until you add one, new email and your requests wait in the queue,
 DeskSmith's own daily work (payment reminders, the morning shipment check) pauses, and everything DeskSmith already did
 stays where it is.
 Each time DeskSmith starts without a license, a window says how many days of the trial are left, or that it has ended,
-and the bar at the top counts down the trial's last week.
+and the bar at the top counts down the trial's last 3 days. A trial that started before version 1.2.1 keeps its 30 days.
 
 - **Buying.** Click **Buy DeskSmith** in the app (in that window, in **Settings > DeskSmith**, and in the bar at the
-  top in the trial's last week), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
+  top in the trial's last 3 days), or [buy it here](https://buy.polar.sh/polar_cl_5DoH7LgnTPFUlK6zNtiK25txLKNhWIDs7Y54o11OY0Q). Polar,
   which sells DeskSmith as its merchant of record, takes the payment, handles the VAT or sales tax that applies where
   you live and keeps your invoices. Your card details go to Polar, never to DeskSmith.
 - **Your license key** is on the page Polar shows when you've paid, and in Polar's
@@ -177,7 +177,7 @@ Each piece of work shows the email it came from, and anything the agent thinks y
 
 © 2026 F8thCoding. All rights reserved.
 
-DeskSmith is commercial software. You may install it and use it free for 30 days. After that, using its agents takes
+DeskSmith is commercial software. You may install it and use it free for 7 days. After that, using its agents takes
 a license, sold by Polar as DeskSmith's merchant of record under its [buyer terms](https://polar.sh/legal/checkout-buyer-terms).
 A license may be active on two computers at a time, for as long as its subscription runs.
 
