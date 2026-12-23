@@ -182,7 +182,7 @@ Each piece of work shows the email it came from, and anything the agent thinks y
 
 ## License
 
-© 2026 F8thCoding. All rights reserved.
+© 2026 [Neagenia S.R.L.](https://neagenia-limited.eu) All rights reserved.
 
 DeskSmith is commercial software. You may install it and use it free for 7 days. After that, using its agents takes
 a license, sold by Polar as DeskSmith's merchant of record under its [buyer terms](https://polar.sh/legal/checkout-buyer-terms).
@@ -192,9 +192,9 @@ You may not copy, sell, rent, lend or redistribute DeskSmith or a license key, m
 get around its license check or free trial, in whole or in part, except as the law expressly allows. To show DeskSmith
 to someone, share the link to this page rather than the installer.
 
-DeskSmith is provided as is, without warranty of any kind. To the extent the law allows, its author isn't liable for
-any loss or damage from using it, including from an email sent, a payment made or a decision taken on the agents'
-work. Nothing here limits the rights you have as a consumer where you live.
+DeskSmith is provided as is, without warranty of any kind. To the extent the law allows, neither Neagenia S.R.L. nor
+DeskSmith's author is liable for any loss or damage from using it, including from an email sent, a payment made or a
+decision taken on the agents' work. Nothing here limits the rights you have as a consumer where you live.
 
 DeskSmith is an independent app, not made or endorsed by Anthropic. Claude and Claude Code are Anthropic's, and your
 subscription or API account is under Anthropic's terms. DeskSmith includes open-source software, which keeps its own
