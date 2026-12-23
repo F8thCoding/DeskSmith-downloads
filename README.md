@@ -109,10 +109,15 @@ right-click the icon to quit. Settings can start it when you sign in to Windows.
 
 ## Updates
 
-DeskSmith updates itself. It looks for a new version when it starts and every few hours, and installs it once you and
-the agents pause for two minutes. It waits while an agent works, and for up to 3 days while you have text you haven't sent.
-A notification then says what's new. If you'd rather not wait, click **Update now** in the blue bar. Your work and
-settings stay as they are, and DeskSmith only installs updates signed with its own key.
+DeskSmith looks for a new version every few minutes.
+
+- **Important updates install themselves** as soon as they're out. The agents finish what they're doing first, and if the
+  window is open you get a minute's notice. DeskSmith starts again within seconds, a notification says what's new, and
+  what you were writing is still there.
+- **Small updates are up to you.** A **1** at Settings says there is one: **Settings > DeskSmith** says what's new, and
+  **Update now** installs it.
+
+Your work and settings stay as they are, and DeskSmith only installs updates signed with its own key.
 
 ## Where things are
 
